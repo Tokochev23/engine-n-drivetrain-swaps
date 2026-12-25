@@ -2,24 +2,13 @@
 
 ![Engine n' Drivetrain Swaps](cover.jpg)
 
-Lets you swap your car's engine and pick which wheels get the power, right in the workshop. The Performance tab gets two new pages, **Engine Swap** and **Drive Type**.
+Adds engine and drivetrain swaps to the workshop under two new Performance tab pages: **Engine Swap** and **Drive Type**.
 
-There are 23 engines, from a Blista's 1.5L four-cylinder to a Vitello's V12. Your car gets the power, gears and sound of the car the engine came from. My Granger went from 600 to 699 hp with a Banshee V10 in it, both at stage 4.
+There are 23 engines, ranging from a Blista's 1.5L four-cylinder to a Vitello's V12, and each swap carries over the donor car's power, gears, and sound (my Granger went from 600 to 699 hp with a Banshee V10, both at stage 4).
 
-examples:
+Engines start at stage 1 and upgrade under Full Engine like any other. Swaps persist when you save, and going back to stock is free.
 
-| Engine | Comes from | Price |
-|---|---|---|
-| '80s I4 1.6L | '85 Karin Futo | $3,500 |
-| '60s V8 5.7L | '68 Classique Stallion | $9,000 |
-| '90s V10 8.0L | Bravado Banshee | $12,000 |
-| 2020s Dual Motor Electric | Pfister Neon | $20,000 |
-
-Engines come at stage 1 and you upgrade them under Full Engine, same as any other. Swaps stay on the car when you save, and going back to stock is free.
-
-Works on 150 cars, trucks and vans, stolen ones too. No motorcycles.
-
-You won't see the new engine when you open the hood. It's part of the car's 3D model, so that stays the same.
+Works on 150 cars, trucks, and vans (stolen ones too), but not motorcycles. The engine doesn't visually change when you open the hood because it's part of the car's 3D model.
 
 ## Before you remove the mod
 
@@ -35,7 +24,7 @@ Requires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook
 - `EngineDrivetrainSwaps-1.0.0-vicehook.zip` for ViceHook's installer. Drop it on `install.bat`.
 - `EngineDrivetrainSwaps-1.0.0-overshee.zip` for Overshee. Check your Overshee settings and make sure the runner's mods folder is the one containing `ViceHook.dll`.
 
-Restart the game after installing. Reloading plugins isn't enough, the engines only get added while the game loads.
+Restart the game after installing, since reloading plugins isn't enough and engines are only added while the game loads.
 
 ## Drive types
 
@@ -46,7 +35,7 @@ Restart the game after installing. Reloading plugins isn't enough, the engines o
 | 4x4 | 50% | $10,000 | `FourByFour` |
 | All-Wheel Drive | 40% | $14,000 | `AllWheelDrive` |
 
-You won't see the one your car already has. Front-wheel drive is cheap for a reason: my Sultan took 4.5 seconds to reach 50 km/h on grass with it, instead of 2.7.
+Your car's factory drive type isn't on the list. With front-wheel drive, my Sultan took 4.5 seconds to reach 50 km/h on grass instead of 2.7.
 
 ## All 23 engines
 
@@ -97,11 +86,11 @@ Vitello         = 30000
 
 Delete the `.ini` to reset back to the defaults. If you use Overshee, keep a copy of your `.ini` before updating because the zip includes its own.
 
-If your engine bay is dirty, the game adds its own $50 on top. That one isn't me.
+If the engine bay is dirty, the game adds an extra $50 on top by itself.
 
 ## If something breaks
 
-Open an issue with the vehicle and what you put in it, and attach `EngineDrivetrainSwaps.log` and `ViceHook.log`.
+Open an issue with the vehicle name and what you put in it, and attach `EngineDrivetrainSwaps.log` and `ViceHook.log`.
 
 ## Building
 
